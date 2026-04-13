@@ -37,3 +37,4 @@ Het enige (grote) verschil is dat de performance 90 is voor mobiel en hiervoor 9
 
 # WebPageTest
 ![export_04132026140916](https://github.com/user-attachments/assets/883d6868-8407-493b-8dca-75231110b938)
+Voor de fonts wordt er eerst een DNS request gestuurd om het op te halen. Het kan beter zijn om de fonts lokaal mee te geven.
