@@ -28,5 +28,12 @@
 ### Desktop
 <img width="500" height="500" alt="Schermafbeelding 2026-04-13 133613" src="https://github.com/user-attachments/assets/12d9464a-7f7e-438a-a2ab-f54c7abf297a"/>
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/fddfb7a0-144d-4b10-ad6f-0b7eb028a28c" />
-
 Er zijn amper verschillen tussen de twee Lighthousetesten.
+
+# PageSpeed Insights
+<img width="500" height="500" alt="Schermafbeelding 2026-04-13 135424" src="https://github.com/user-attachments/assets/9f978b62-6b2a-4765-b003-bb3a516fdee6" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/88cd389c-5749-4b28-9496-b692f483889c" />
+Het enige (grote) verschil is dat de performance 90 is voor mobiel en hiervoor 99.
+
+# WebPageTest
+![export_04132026140916](https://github.com/user-attachments/assets/883d6868-8407-493b-8dca-75231110b938)
